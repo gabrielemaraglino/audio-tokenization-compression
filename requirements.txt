@@ -1,0 +1,7 @@
+numpy
+soundfile
+scipy
+pandas
+tiktoken
+zip2zip-compression
+rustymimi
